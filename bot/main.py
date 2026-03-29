@@ -112,7 +112,7 @@ class RadioBot(BaseBot):
     async def on_start(self, session_metadata):
         print('Radio bot started.')
         try:
-            await self.highrise.teleport(session_metadata.user_id, Position(16.5, 13.5, 1.5, 'FrontLeft'))
+            await self.highrise.teleport(session_metadata.user_id, Position(16.0, 13.0, 1.0, 'FrontRight'))
         except Exception as e:
             print(f'Bot teleport error: {e}')
 
